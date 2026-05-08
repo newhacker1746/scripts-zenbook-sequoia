@@ -1,0 +1,1 @@
+/Applications/Chromium.app/Contents/MacOS/Chromium --enable-skia-graphite --skia-graphite-backend=metal --enable-features=UseSkiaGraphite,SkiaGraphitePrecompilation --disable-features=UseSkiaRenderer --use-angle=metal
